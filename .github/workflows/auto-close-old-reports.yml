@@ -7,7 +7,7 @@ on:
 jobs:
   check-version:
     if: contains(join(github.event.issue.labels.*.name, ','), 'auto-report')
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     permissions:
       issues: write
     steps:
