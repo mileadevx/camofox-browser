@@ -9,7 +9,7 @@ on:
 
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     name: Deploy to Cloudflare Workers
     steps:
       - uses: actions/checkout@v4
